@@ -15,6 +15,7 @@ on:
 # below opts in to what it needs, so a future job added without its own
 # `permissions:` block inherits nothing.
 permissions: {}
+cache-mode: read
 
 jobs:
 
